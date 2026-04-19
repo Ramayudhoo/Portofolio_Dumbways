@@ -1,0 +1,16 @@
+[
+  {
+    "id": "1",
+    "title": "Junior Web Developer",
+    "company": "Tech Startup Indonesia",
+    "duration": "2024 - 2025",
+    "description": "Membangun fitur frontend menggunakan React dan backend menggunakan Node.js + Express. Berkolaborasi dengan tim dalam sprint 2 mingguan."
+  },
+  {
+    "id": "2",
+    "title": "Fullstack Developer Intern",
+    "company": "PT Digital Nusantara",
+    "duration": "2023 - 2024",
+    "description": "Magang sebagai fullstack developer, membantu pengembangan sistem manajemen konten berbasis web."
+  }
+]

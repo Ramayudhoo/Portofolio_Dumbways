@@ -1,0 +1,26 @@
+[
+  {
+    "id": "1",
+    "title": "Portfolio Website",
+    "description": "Personal portfolio website dibangun menggunakan Node.js, Express, dan Handlebars dengan fitur dark mode.",
+    "image": "",
+    "github_link": "https://github.com",
+    "demo_link": "https://example.com"
+  },
+  {
+    "id": "2",
+    "title": "Todo App",
+    "description": "Aplikasi todo list sederhana dengan fitur CRUD, filter by status, dan penyimpanan localStorage.",
+    "image": "",
+    "github_link": "https://github.com",
+    "demo_link": "https://example.com"
+  },
+  {
+    "id": "cee38bc5-8089-4504-b444-4df0cc289d9c",
+    "title": "portfolio website",
+    "description": "portofolio website",
+    "image": "/uploads/1776610294947-Screenshot_(11).png",
+    "github_link": "https://github.com/Ramayudhoo/Dumbways.id",
+    "demo_link": ""
+  }
+]
